@@ -7,11 +7,8 @@ import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.HoeItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ShovelItem;
 import net.minecraft.world.item.equipment.ArmorType;
 
 public final class ModItems {
@@ -24,12 +21,12 @@ public final class ModItems {
             new Item.Properties().sword(ArcaneMaterials.TOOL, 3.0F, -2.4F));
     public static final Item ARCANE_PICKAXE = register("arcane_pickaxe", Item::new,
             new Item.Properties().pickaxe(ArcaneMaterials.TOOL, 1.0F, -2.8F));
-    public static final Item ARCANE_AXE = register("arcane_axe",
-            p -> new AxeItem(ArcaneMaterials.TOOL, 5.0F, -3.0F, p), new Item.Properties());
-    public static final Item ARCANE_SHOVEL = register("arcane_shovel",
-            p -> new ShovelItem(ArcaneMaterials.TOOL, 1.5F, -3.0F, p), new Item.Properties());
-    public static final Item ARCANE_HOE = register("arcane_hoe",
-            p -> new HoeItem(ArcaneMaterials.TOOL, -1.0F, 0.0F, p), new Item.Properties());
+    public static final Item ARCANE_AXE = register("arcane_axe", Item::new,
+            new Item.Properties().axe(ArcaneMaterials.TOOL, 5.0F, -3.0F));
+    public static final Item ARCANE_SHOVEL = register("arcane_shovel", Item::new,
+            new Item.Properties().shovel(ArcaneMaterials.TOOL, 1.5F, -3.0F));
+    public static final Item ARCANE_HOE = register("arcane_hoe", Item::new,
+            new Item.Properties().hoe(ArcaneMaterials.TOOL, -1.0F, 0.0F));
 
     // Armadura
     public static final Item ARCANE_HELMET = armor("arcane_helmet", ArmorType.HELMET);
