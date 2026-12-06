@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "forja_arcana:arcane_ingot"
+  },
+  "result": {
+    "id": "forja_arcana:arcane_chestplate",
+    "count": 1
+  }
+}

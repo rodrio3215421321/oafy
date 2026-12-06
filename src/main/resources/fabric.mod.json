@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "forja_arcana",
+  "version": "${version}",
+  "name": "Forja Arcana",
+  "description": "Armaduras, armas, herramientas, encantamientos y poderes arcanos.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.forjaarcana.ForjaArcana"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

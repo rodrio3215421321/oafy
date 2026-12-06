@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "forja_arcana:arcane"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "forja_arcana:arcane"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "forja_arcana:arcane"
+      }
+    ]
+  }
+}

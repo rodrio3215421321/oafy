@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond",
+    "minecraft:amethyst_shard",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "forja_arcana:arcane_ingot",
+    "count": 2
+  }
+}
